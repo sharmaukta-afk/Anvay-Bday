@@ -1,0 +1,540 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #121212;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  padding: 15px;
+}
+
+.slide-container {
+  width: 100%;
+  max-width: 390px;
+  min-height: 680px;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  min-height: 680px;
+  padding: 28px 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.slide.active {
+  display: flex;
+}
+
+/* ================= SLIDE 1: CLASSIC GOOGLE THEME ================= */
+#slide1 {
+  background-color: #F7F4EB;
+  background-image: radial-gradient(#dcd7c9 0.8px, transparent 0.8px);
+  background-size: 16px 16px;
+  color: #1f1f1f;
+}
+
+.s1-top {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.google-logo {
+  font-size: 46px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin-top: 8px;
+}
+.g-blue { color: #4285F4; }
+.g-red { color: #EA4335; }
+.g-yellow { color: #FBBC05; }
+.g-green { color: #34A853; }
+
+.search-bar-1 {
+  width: 95%;
+  background: #fff;
+  border: 1.5px solid #dcdcdc;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  margin: 14px 0 10px;
+}
+
+.search-bar-1 span {
+  padding: 10px 16px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.search-btn-blue {
+  background: #4285F4;
+  color: white;
+  padding: 11px 16px;
+  font-size: 14px;
+}
+
+.tabs {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: #666;
+  width: 90%;
+  border-bottom: 1px solid #e0dcd0;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.tabs span.active-tab {
+  color: #111;
+  font-weight: 700;
+  border-bottom: 2px solid #111;
+  padding-bottom: 6px;
+}
+
+.photo-row-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.sketch-frame {
+  aspect-ratio: 1 / 1.15;
+  border: 2px solid #2b2b2b;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 3px 3px 0px #2b2b2b;
+}
+
+.sketch-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bday-title-1 {
+  text-align: center;
+  margin-top: 12px;
+  line-height: 0.95;
+}
+
+.bday-title-1 .big-caps {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  display: block;
+}
+
+.bday-title-1 .script-sub {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 400;
+  display: block;
+}
+
+.anvay-sub {
+  font-size: 18px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  display: block;
+  margin-top: 6px;
+}
+
+.caption-mono {
+  font-family: 'Space Mono', monospace;
+  font-size: 11.5px;
+  text-align: center;
+  color: #333;
+  line-height: 1.5;
+  margin: 12px 10px 8px;
+}
+
+/* ================= SLIDE 2: PASTEL SCRAPBOOK GOOGLE THEME ================= */
+#slide2 {
+  background-color: #FFFDF9;
+  color: #444;
+}
+
+.pastel-header {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.pastel-header .cursive {
+  font-family: 'Caveat', cursive;
+  font-size: 36px;
+  color: #888;
+  display: block;
+  line-height: 0.8;
+}
+
+.pastel-header .pastel-caps {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.c1 { color: #8AB4F8; }
+.c2 { color: #F28B82; }
+.c3 { color: #FDD663; }
+.c4 { color: #81C995; }
+.c5 { color: #C58AF9; }
+
+.search-bar-2 {
+  width: 95%;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 25px;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin: 10px 0 6px;
+  font-size: 13px;
+}
+
+.search-stats {
+  width: 90%;
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.search-stats span {
+  color: #7BA6F9;
+  font-weight: 600;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  width: 92%;
+  margin: 5px 0 15px;
+}
+
+.polaroid {
+  aspect-ratio: 1 / 1;
+  background: #EFEBE9;
+  border: 6px solid #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+  cursor: pointer;
+  overflow: visible;
+}
+
+.polaroid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tape {
+  position: absolute;
+  width: 48px;
+  height: 14px;
+  opacity: 0.85;
+  z-index: 2;
+}
+.tape-blue { background: #A8C7FA; top: -8px; left: -10px; transform: rotate(-25deg); }
+.tape-pink { background: #F6AEA9; top: -8px; right: -10px; transform: rotate(25deg); }
+.tape-yellow { background: #FDE293; bottom: -8px; left: -10px; transform: rotate(25deg); }
+.tape-green { background: #A8DAB5; bottom: -8px; right: -10px; transform: rotate(-25deg); }
+
+.did-you-mean {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 14px;
+  padding: 10px 14px;
+  width: 92%;
+  font-size: 11.5px;
+  line-height: 1.6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+
+.did-you-mean .highlight {
+  color: #669DF6;
+  font-weight: 600;
+}
+
+/* ================= SLIDE 3: VINTAGE RECEIPT THEME ================= */
+#slide3 {
+  background-color: #EFECE6;
+  background-image: 
+    linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, rgba(0, 0, 0, 0.04) 50%, rgba(255, 255, 255, 0.4) 100%),
+    radial-gradient(circle at 20% 30%, rgba(0, 0, 0, 0.03), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(0, 0, 0, 0.04), transparent 50%);
+  color: #1a1a1a;
+  font-family: 'Space Mono', monospace;
+  padding: 24px 22px;
+  border-radius: 4px;
+}
+
+.receipt-header {
+  text-align: center;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.receipt-title {
+  font-family: 'Special Elite', cursive;
+  font-size: 32px;
+  letter-spacing: 1px;
+  line-height: 1.05;
+  color: #111;
+  text-transform: uppercase;
+}
+
+.receipt-subtitle {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 6px;
+  color: #444;
+  font-weight: 700;
+}
+
+.receipt-meta {
+  width: 100%;
+  font-size: 10.5px;
+  line-height: 1.5;
+  margin: 12px 0 8px;
+  color: #222;
+}
+
+.dashed-line {
+  width: 100%;
+  border-top: 1.5px dashed #333;
+  margin: 8px 0;
+}
+
+.receipt-items {
+  width: 100%;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.receipt-total-section {
+  width: 100%;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.priceless-tag {
+  text-align: right;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.card-info {
+  width: 100%;
+  font-size: 10.5px;
+  line-height: 1.55;
+  margin-top: 6px;
+}
+
+.barcode-box {
+  text-align: center;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.barcode-font {
+  font-family: 'Libre Barcode 39', cursive;
+  font-size: 56px;
+  line-height: 0.8;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.copyright-text {
+  font-size: 9.5px;
+  color: #444;
+  margin-top: 4px;
+}
+
+/* ================= SLIDE 4: ME & MY BESTIE ("US CORE") ================= */
+#slide4 {
+  background-color: #FFFFFF;
+  color: #222;
+  padding: 24px 18px 26px;
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.s4-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  -webkit-text-stroke: 1.2px #111;
+  text-shadow: 2px 2px 0px #111;
+  letter-spacing: 0.5px;
+  margin-top: 4px;
+  text-align: center;
+}
+
+.s4-top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 100%;
+}
+
+.s4-card {
+  height: 225px;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.s4-pink { background-color: #F49BB4; }
+.s4-blue { background-color: #A7D4FA; }
+
+.s4-card img,
+.s4-bottom-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.s4-sticker-left {
+  position: absolute;
+  bottom: 6px;
+  left: 6px;
+  font-size: 32px;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.s4-sticker-right {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  font-size: 32px;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.s4-bottom-wrapper {
+  width: 88%;
+  height: 280px;
+  background-color: #737373;
+  border-radius: 30px;
+  padding: 16px;
+  position: relative;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  margin-top: 6px;
+}
+
+.s4-bow {
+  position: absolute;
+  top: -16px;
+  right: -12px;
+  font-size: 40px;
+  transform: rotate(18deg);
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.2));
+}
+
+.s4-bottom-inner {
+  width: 100%;
+  height: 100%;
+  background-color: #3a3532;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.s4-us-core {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 3px 12px;
+  border-radius: 12px;
+  z-index: 3;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* नेविगेशन बटन */
+.controls {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button {
+  background: #fff;
+  color: #111;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12.5px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s, color 0.2s;
+}
+
+button.active-btn {
+  background: #4285F4;
+  color: #fff;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+input[type="file"] {
+  display: none;
+}
